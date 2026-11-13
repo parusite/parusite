@@ -1,3 +1,5 @@
+<img width="800" height="393" alt="ezgif-49ff0b4e355da8bb" src="https://github.com/user-attachments/assets/2d88e251-fef0-41d0-8410-f18526da1744" />
+
 # "IVE BEEN LEGIT PERMA-TRIPPING SINCE I SMOKED COVID-19"
  <p align="center">
  faaaaaaaaaacts.
