@@ -13,6 +13,3 @@ the end, it doesnt matter.
  
  [THE CRO!!](https://github.com/TheHuntersHusband)
  
-[rewards!! :-D](https://github.com/Ponytowns-rewards)
-
- <p align="center">
